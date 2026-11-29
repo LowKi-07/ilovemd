@@ -212,6 +212,10 @@ This repo's remote is a **personal GitHub account** — never push from the offi
 - Personal Claude session (or Terminal): review changes and `git push`
 - Branches: `main` is the live site (ilovemd.xyz). `stage` is the design playground, deployed by its own Render service (see **Stage environment** in `DEPLOY.md`). Experiments go on `stage`; ready work is merged into `main`
 
+## Cloud sessions
+
+Cloud (claude.ai/code) sessions for this project run in the personal **`ilovemd`** environment, which is saved for `LowKi-07/ilovemd` and whose setup script runs `npm install`. If a session finds itself in any other environment (e.g. `Subalaya` or `Default`), move it onto `ilovemd` with `switch_environment` before making changes, and put any network or setup change this project needs on `ilovemd`, never on another project's environment.
+
 ## Starting the server manually
 
 ```
